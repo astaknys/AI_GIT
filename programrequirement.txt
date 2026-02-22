@@ -1,0 +1,5 @@
+- use docs folder for ducumentation
+- must be contained in a single python file
+- must use openrouter model stepfun/step-3.5-flash:free to make a summary of user provided text
+- must use streamlit for  a web interface
+- must take openrouter API from a file named "api_key.txt"
